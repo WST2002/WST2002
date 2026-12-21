@@ -51,7 +51,7 @@ VS Code: [Marketplace](https://marketplace.visualstudio.com/items?itemName=wst20
 
 Jira said Done, CI was green, and a test had quietly stopped checking anything. Proof of Done for Jira is a free Forge app that reads the pull requests behind a work item and blocks Done when a test was skipped, deleted or loosened to get green. It shows the file, the line and the test before and after, works with GitHub and Bitbucket, and has a Rovo agent and MCP tools. My entry for Atlassian Codegeist 2026.
 
-▶ [4-minute demo](https://youtu.be/1SK-aSDd0xo) · 📖 [Read the story](https://dev.to/wst2002rk/jira-said-done-it-wasnt-and-the-bug-showed-up-later-so-i-made-jira-check-first-9ed) · 🏆 [Devpost](https://devpost.com/software/proof-of-done-for-jira)
+▶ [4-minute demo](https://youtu.be/teJteSrzxrQ) · 📖 [Read the story](https://dev.to/wst2002rk/jira-said-done-it-wasnt-and-the-bug-showed-up-later-so-i-made-jira-check-first-9ed) · 🏆 [Devpost](https://devpost.com/software/proof-of-done-for-jira)
 
 ### 🌐 Portfolio
 
